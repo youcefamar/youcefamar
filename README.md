@@ -5,7 +5,7 @@ AI/ML Engineer & Full Stack Developer
 
 ## About Me
 
-I'm a Computer Science graduate with a Master's degree in Artificial Intelligence. I build AI-powered applications, machine learning pipelines, and full-stack solutions.
+I build AI-powered applications, machine learning pipelines, and full-stack solutions.
 
 My main areas of interest are Machine Learning, Generative AI, RAG, Computer Vision, and MLOps.
 
